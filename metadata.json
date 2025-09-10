@@ -1,0 +1,7 @@
+{
+  "name": "Image Maker",
+  "description": "A comprehensive suite of image and PDF utilities, including resizing, conversion, watermarking, and PDF creation, all within a clean, mobile-friendly interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
